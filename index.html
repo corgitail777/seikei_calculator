@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <head>
+        <meta charset="utf-8">
+        <title>成形計算機</title>
+    </head>
+    <body>
+        <h1>成形計算機</h1>
+
+        <p>ダンゴ重量(kg)</p>
+        <input type="number" id="dango">
+
+        <p>準備(kg)</p>
+        <input type="number" id="prepare">
+
+        <p>追加</p>
+        <input type="number" id="addWeight">
+        
+        <p>タイプ</p>
+        <select id="type" onchange="changeType()">
+            <option value="SET">SET</option>
+            <option value="MULTI">MULTI</option>
+        </select>
+
+        <div id="setArea" style="display:block;">
+
+            <h3>SET入力</h3>
+
+            <p>RH良品数</p>
+            <input type="number" id="rhGood">
+
+            <p>RH不良数</p>
+            <input type="number" id="rhNg">
+
+            <p>RH製品重量</p>
+            <input type="number" id="rhWeight">
+
+            <p>LH良品数</p>
+            <input type="number" id="lhGood">
+        
+            <p>LH不良数</p>
+            <input type="number" id="lhNg">
+
+            <p>LH製品重量</p>
+            <input type="number" id="lhWeight">
+
+            <p>スプール重量</p>
+            <input type="number" id="setSpool">
+
+        </div>
+
+        <div id="multiArea" style="display:none;">
+
+            <h3>MULTI入力</h3>
+
+            <p>良品数</p>
+            <input type="number" id="multiGood">
+
+            <p>不良数</p>
+            <input type="number" id="multiNg">
+
+            <p>製品重量</p>
+            <input type="number" id="multiWeight">
+
+            <p>スプール重量</p>
+            <input type="number" id="multiSpool">
+
+            <p>取数</p>
+            <input type="number" id="cavity">
+
+        </div>
+
+
+        <button onclick="calc()">
+            計算
+        </button>
+
+        <button onclick="clearForm()">
+            クリア
+        </button>
+
+        <h2 id="usageResult">使用量：0kg</h2>
+        <h2 id="remainResult">終了：0kg</h2>
+      
+        <script src="app.js"></script>
+        
+    </body>
+</html>
