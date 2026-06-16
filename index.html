@@ -7,17 +7,9 @@
         <title>成形計算機</title>
     </head>
     <body>
+
         <h1>成形計算機</h1>
 
-        <p>ダンゴ重量(kg)</p>
-        <input type="number" id="dango">
-
-        <p>準備(kg)</p>
-        <input type="number" id="prepare">
-
-        <p>追加</p>
-        <input type="number" id="addWeight">
-        
         <p>タイプ</p>
         <select id="type" onchange="changeType()">
             <option value="SET">SET</option>
@@ -30,18 +22,18 @@
 
             <p>RH良品数</p>
             <input type="number" id="rhGood">
+            
+            <p>LH良品数</p>
+            <input type="number" id="lhGood">
 
             <p>RH不良数</p>
             <input type="number" id="rhNg">
+            
+            <p>LH不良数</p>
+            <input type="number" id="lhNg">
 
             <p>RH製品重量</p>
             <input type="number" id="rhWeight">
-
-            <p>LH良品数</p>
-            <input type="number" id="lhGood">
-        
-            <p>LH不良数</p>
-            <input type="number" id="lhNg">
 
             <p>LH製品重量</p>
             <input type="number" id="lhWeight">
@@ -72,7 +64,16 @@
 
         </div>
 
+        <p>ダンゴ重量(kg)</p>
+        <input type="number" id="dango">
 
+        <p>準備(kg)</p>
+        <input type="number" id="prepare">
+
+        <p>追加</p>
+        <input type="number" id="addWeight">
+
+        <br><BR>
         <button onclick="calc()">
             計算
         </button>
